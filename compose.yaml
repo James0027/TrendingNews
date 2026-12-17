@@ -1,0 +1,12 @@
+services:
+  trending-news:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - '4444:4444'
+    restart: unless-stopped
+    volumes:
+      - trending_data:/app/.data
+volumes:
+  trending_data:

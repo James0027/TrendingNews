@@ -1,0 +1,1779 @@
+{
+  "bbc": {
+    "title": "World · RSS",
+    "name": "BBC",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.bbc.com/news",
+    "color": "red",
+    "interval": 1800000
+  },
+  "bbc-politics": {
+    "title": "Politics · RSS",
+    "name": "BBC",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.bbc.com/news/politics",
+    "color": "red",
+    "interval": 1800000
+  },
+  "bbc-business": {
+    "title": "Business · RSS",
+    "name": "BBC",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://www.bbc.com/news/business",
+    "color": "red",
+    "interval": 1800000
+  },
+  "bbc-technology": {
+    "title": "Technology · RSS",
+    "name": "BBC",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://www.bbc.com/news/technology",
+    "color": "red",
+    "interval": 1800000
+  },
+  "bbc-sport": {
+    "title": "Sport · RSS",
+    "name": "BBC",
+    "type": "realtime",
+    "column": "sports",
+    "home": "https://www.bbc.com/sport",
+    "color": "red",
+    "interval": 1800000
+  },
+  "bbc-entertainment": {
+    "title": "Entertainment · RSS",
+    "name": "BBC",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.bbc.com/news/entertainment_and_arts",
+    "color": "red",
+    "interval": 1800000
+  },
+  "bbc-health": {
+    "title": "Health · RSS",
+    "name": "BBC",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.bbc.com/news/health",
+    "color": "red",
+    "interval": 1800000
+  },
+  "bbc-science": {
+    "title": "Science · RSS",
+    "name": "BBC",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.bbc.com/news/science_and_environment",
+    "color": "red",
+    "interval": 1800000
+  },
+  "bbc-education": {
+    "title": "Education · RSS",
+    "name": "BBC",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.bbc.com/news/education",
+    "color": "red",
+    "interval": 1800000
+  },
+  "guardian": {
+    "title": "World · RSS",
+    "name": "The Guardian",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.theguardian.com/world",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "guardian-business": {
+    "title": "Business · RSS",
+    "name": "The Guardian",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://www.theguardian.com/uk/business",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "guardian-technology": {
+    "title": "Technology · RSS",
+    "name": "The Guardian",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://www.theguardian.com/uk/technology",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "guardian-sport": {
+    "title": "Sport · RSS",
+    "name": "The Guardian",
+    "type": "realtime",
+    "column": "sports",
+    "home": "https://www.theguardian.com/uk/sport",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "guardian-culture": {
+    "title": "Culture · RSS",
+    "name": "The Guardian",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.theguardian.com/uk/culture",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "guardian-politics": {
+    "title": "Politics · RSS",
+    "name": "The Guardian",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.theguardian.com/politics",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "guardian-science": {
+    "title": "Science · RSS",
+    "name": "The Guardian",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.theguardian.com/science",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "guardian-education": {
+    "title": "Education · RSS",
+    "name": "The Guardian",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.theguardian.com/education",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "guardian-lifeandstyle": {
+    "title": "Life & Style · RSS",
+    "name": "The Guardian",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.theguardian.com/lifeandstyle",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "guardian-health": {
+    "title": "Health · RSS",
+    "name": "The Guardian",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.theguardian.com/society/health",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "guardian-motoring": {
+    "title": "Motoring · RSS",
+    "name": "The Guardian",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.theguardian.com/technology/motoring",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "guardian-automotive-industry": {
+    "title": "Automotive industry · RSS",
+    "name": "The Guardian",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.theguardian.com/business/automotive-industry",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "nytimes": {
+    "title": "World · RSS",
+    "name": "纽约时报",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.nytimes.com",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "nytimes-home": {
+    "title": "Top Stories · RSS",
+    "name": "纽约时报",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.nytimes.com",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "nytimes-business": {
+    "title": "Business · RSS",
+    "name": "纽约时报",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://www.nytimes.com/section/business",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "nytimes-technology": {
+    "title": "Technology · RSS",
+    "name": "纽约时报",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://www.nytimes.com/section/technology",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "nytimes-arts": {
+    "title": "Arts · RSS",
+    "name": "纽约时报",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.nytimes.com/section/arts",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "nytimes-health": {
+    "title": "Health · RSS",
+    "name": "纽约时报",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.nytimes.com/section/health",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "nytimes-science": {
+    "title": "Science · RSS",
+    "name": "纽约时报",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.nytimes.com/section/science",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "nytimes-education": {
+    "title": "Education · RSS",
+    "name": "纽约时报",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.nytimes.com/section/education",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "nytimes-politics": {
+    "title": "Politics · RSS",
+    "name": "纽约时报",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.nytimes.com/section/politics",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "nytimes-automobiles": {
+    "title": "Automobiles · RSS",
+    "name": "纽约时报",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.nytimes.com/section/automobiles",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "npr": {
+    "title": "World · RSS",
+    "name": "NPR",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.npr.org",
+    "color": "red",
+    "interval": 1800000
+  },
+  "npr-news": {
+    "title": "Top Stories · RSS",
+    "name": "NPR",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.npr.org/sections/news",
+    "color": "red",
+    "interval": 1800000
+  },
+  "npr-business": {
+    "title": "Business · RSS",
+    "name": "NPR",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://www.npr.org/sections/business",
+    "color": "red",
+    "interval": 1800000
+  },
+  "npr-technology": {
+    "title": "Technology · RSS",
+    "name": "NPR",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://www.npr.org/sections/technology",
+    "color": "red",
+    "interval": 1800000
+  },
+  "npr-sports": {
+    "title": "Sports · RSS",
+    "name": "NPR",
+    "type": "realtime",
+    "column": "sports",
+    "home": "https://www.npr.org/sections/sports",
+    "color": "red",
+    "interval": 1800000
+  },
+  "npr-arts": {
+    "title": "Arts & Entertainment · RSS",
+    "name": "NPR",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.npr.org/sections/arts",
+    "color": "red",
+    "interval": 1800000
+  },
+  "npr-health": {
+    "title": "Health · RSS",
+    "name": "NPR",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.npr.org/sections/health",
+    "color": "red",
+    "interval": 1800000
+  },
+  "npr-science": {
+    "title": "Science · RSS",
+    "name": "NPR",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.npr.org/sections/science",
+    "color": "red",
+    "interval": 1800000
+  },
+  "npr-education": {
+    "title": "Education · RSS",
+    "name": "NPR",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.npr.org/sections/education",
+    "color": "red",
+    "interval": 1800000
+  },
+  "npr-politics": {
+    "title": "Politics · RSS",
+    "name": "NPR",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.npr.org/sections/politics",
+    "color": "red",
+    "interval": 1800000
+  },
+  "googlenews": {
+    "title": "World · RSS",
+    "name": "Google News",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://news.google.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "googlenews-china": {
+    "title": "中国 · RSS",
+    "name": "Google News",
+    "type": "realtime",
+    "column": "china",
+    "home": "https://news.google.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "googlenews-politics": {
+    "title": "Politics · RSS",
+    "name": "Google News",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://news.google.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "googlenews-business": {
+    "title": "Business · RSS",
+    "name": "Google News",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://news.google.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "googlenews-technology": {
+    "title": "Technology · RSS",
+    "name": "Google News",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://news.google.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "googlenews-sports": {
+    "title": "Sports · RSS",
+    "name": "Google News",
+    "type": "realtime",
+    "column": "sports",
+    "home": "https://news.google.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "googlenews-entertainment": {
+    "title": "Entertainment · RSS",
+    "name": "Google News",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://news.google.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "googlenews-health": {
+    "title": "Health · RSS",
+    "name": "Google News",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://news.google.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "googlenews-science": {
+    "title": "Science · RSS",
+    "name": "Google News",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://news.google.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "googlenews-education": {
+    "title": "Education · RSS",
+    "name": "Google News",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://news.google.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "defensenews": {
+    "title": "Latest · RSS",
+    "name": "Defense News",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.defensenews.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "militarytimes": {
+    "title": "Latest · RSS",
+    "name": "Military Times",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.militarytimes.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "breakingdefense": {
+    "title": "Defense industry · RSS",
+    "name": "Breaking Defense",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://breakingdefense.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "twz": {
+    "title": "Defense analysis · RSS",
+    "name": "The War Zone",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.twz.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "defensescoop": {
+    "title": "Pentagon tech · RSS",
+    "name": "DefenseScoop",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://defensescoop.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "cnbc-top": {
+    "title": "Top News · RSS",
+    "name": "CNBC",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://www.cnbc.com",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "techcrunch": {
+    "title": "科技资讯 · RSS",
+    "name": "TechCrunch",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://techcrunch.com",
+    "color": "green",
+    "interval": 1800000
+  },
+  "theverge": {
+    "title": "科技资讯 · RSS",
+    "name": "The Verge",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://www.theverge.com",
+    "color": "purple",
+    "interval": 1800000
+  },
+  "arstechnica": {
+    "title": "科技资讯 · RSS",
+    "name": "Ars Technica",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://arstechnica.com",
+    "color": "orange",
+    "interval": 1800000
+  },
+  "reddit": {
+    "title": "Popular · RSS",
+    "name": "Reddit",
+    "type": "realtime",
+    "column": "world",
+    "home": "https://www.reddit.com/r/popular",
+    "color": "orange",
+    "interval": 1800000
+  },
+  "devto": {
+    "title": "开发者 · RSS",
+    "name": "DEV Community",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://dev.to",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "lobsters": {
+    "title": "技术社区 · RSS",
+    "name": "Lobsters",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://lobste.rs",
+    "color": "red",
+    "interval": 1800000
+  },
+  "v2ex": {
+    "redirect": "v2ex-share",
+    "name": "V2EX",
+    "column": "tech",
+    "home": "https://v2ex.com/",
+    "color": "slate",
+    "interval": 600000,
+    "title": "最新分享"
+  },
+  "v2ex-share": {
+    "name": "V2EX",
+    "column": "tech",
+    "home": "https://v2ex.com/",
+    "color": "slate",
+    "interval": 600000,
+    "title": "最新分享"
+  },
+  "zhihu": {
+    "name": "知乎",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.zhihu.com",
+    "color": "blue",
+    "interval": 600000
+  },
+  "weibo": {
+    "title": "实时热搜",
+    "name": "微博",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://weibo.com",
+    "color": "red",
+    "interval": 120000
+  },
+  "weibo-entertainment": {
+    "title": "文娱榜",
+    "name": "微博",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://s.weibo.com/top/summary?cate=entrank",
+    "color": "red",
+    "interval": 120000
+  },
+  "weibo-society": {
+    "title": "社会榜",
+    "name": "微博",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://s.weibo.com/top/summary?cate=socialevent",
+    "color": "red",
+    "interval": 120000
+  },
+  "weibo-technology": {
+    "title": "科技榜",
+    "name": "微博",
+    "type": "hottest",
+    "column": "tech",
+    "home": "https://s.weibo.com/top/summary?cate=tech",
+    "color": "red",
+    "interval": 120000
+  },
+  "weibo-life": {
+    "title": "生活榜",
+    "name": "微博",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://s.weibo.com/top/summary?cate=life",
+    "color": "red",
+    "interval": 120000
+  },
+  "weibo-sports": {
+    "title": "体育榜",
+    "name": "微博",
+    "type": "hottest",
+    "column": "sports",
+    "home": "https://s.weibo.com/top/summary?cate=sport",
+    "color": "red",
+    "interval": 120000
+  },
+  "weibo-gaming": {
+    "title": "ACG榜",
+    "name": "微博",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://s.weibo.com/top/summary?cate=game",
+    "color": "red",
+    "interval": 120000
+  },
+  "zaobao": {
+    "name": "联合早报",
+    "type": "realtime",
+    "desc": "来自第三方网站: 早晨报",
+    "column": "world",
+    "home": "https://www.zaobao.com",
+    "color": "red",
+    "interval": 1800000
+  },
+  "coolapk": {
+    "title": "今日最热",
+    "name": "酷安",
+    "type": "hottest",
+    "column": "tech",
+    "home": "https://coolapk.com",
+    "color": "green",
+    "interval": 600000
+  },
+  "mktnews": {
+    "redirect": "mktnews-flash",
+    "name": "MKTNews",
+    "column": "finance",
+    "home": "https://mktnews.net",
+    "color": "indigo",
+    "interval": 120000,
+    "title": "快讯"
+  },
+  "mktnews-flash": {
+    "name": "MKTNews",
+    "column": "finance",
+    "home": "https://mktnews.net",
+    "color": "indigo",
+    "interval": 120000,
+    "title": "快讯"
+  },
+  "wallstreetcn": {
+    "redirect": "wallstreetcn-quick",
+    "name": "华尔街见闻",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://wallstreetcn.com/",
+    "color": "blue",
+    "interval": 300000,
+    "title": "快讯"
+  },
+  "wallstreetcn-quick": {
+    "name": "华尔街见闻",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://wallstreetcn.com/",
+    "color": "blue",
+    "interval": 300000,
+    "title": "快讯"
+  },
+  "wallstreetcn-news": {
+    "name": "华尔街见闻",
+    "column": "finance",
+    "home": "https://wallstreetcn.com/",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "最新"
+  },
+  "wallstreetcn-hot": {
+    "name": "华尔街见闻",
+    "type": "hottest",
+    "column": "finance",
+    "home": "https://wallstreetcn.com/",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "最热"
+  },
+  "36kr": {
+    "redirect": "36kr-quick",
+    "name": "36氪",
+    "type": "realtime",
+    "disable": "cf",
+    "column": "tech",
+    "home": "https://36kr.com",
+    "color": "blue",
+    "interval": 600000,
+    "title": "快讯"
+  },
+  "36kr-quick": {
+    "name": "36氪",
+    "type": "realtime",
+    "disable": "cf",
+    "column": "tech",
+    "home": "https://36kr.com",
+    "color": "blue",
+    "interval": 600000,
+    "title": "快讯"
+  },
+  "36kr-renqi": {
+    "name": "36氪",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "tech",
+    "home": "https://36kr.com",
+    "color": "blue",
+    "interval": 600000,
+    "title": "人气榜"
+  },
+  "douyin": {
+    "name": "抖音",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.douyin.com",
+    "color": "gray",
+    "interval": 600000
+  },
+  "hupu": {
+    "title": "步行街热帖",
+    "name": "虎扑",
+    "type": "hottest",
+    "column": "sports",
+    "home": "https://hupu.com",
+    "color": "red",
+    "interval": 600000
+  },
+  "hupu-football": {
+    "title": "足球话题区",
+    "name": "虎扑",
+    "type": "hottest",
+    "column": "sports",
+    "home": "https://bbs.hupu.com/topic-hot",
+    "color": "red",
+    "interval": 600000
+  },
+  "dongqiudi": {
+    "title": "头条",
+    "name": "懂球帝",
+    "type": "realtime",
+    "column": "sports",
+    "home": "https://www.dongqiudi.com",
+    "color": "green",
+    "interval": 600000
+  },
+  "dongqiudi-premierleague": {
+    "title": "英超",
+    "name": "懂球帝",
+    "type": "realtime",
+    "column": "sports",
+    "home": "https://www.dongqiudi.com/",
+    "color": "green",
+    "interval": 600000
+  },
+  "dongqiudi-seriea": {
+    "title": "意甲",
+    "name": "懂球帝",
+    "type": "realtime",
+    "column": "sports",
+    "home": "https://www.dongqiudi.com/",
+    "color": "green",
+    "interval": 600000
+  },
+  "dongqiudi-laliga": {
+    "title": "西甲",
+    "name": "懂球帝",
+    "type": "realtime",
+    "column": "sports",
+    "home": "https://www.dongqiudi.com/",
+    "color": "green",
+    "interval": 600000
+  },
+  "dongqiudi-bundesliga": {
+    "title": "德甲",
+    "name": "懂球帝",
+    "type": "realtime",
+    "column": "sports",
+    "home": "https://www.dongqiudi.com/",
+    "color": "green",
+    "interval": 600000
+  },
+  "aihot": {
+    "name": "AIHOT",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://aihot.news/all",
+    "color": "blue",
+    "interval": 300000
+  },
+  "tieba": {
+    "title": "热议",
+    "name": "百度贴吧",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://tieba.baidu.com",
+    "color": "blue",
+    "interval": 600000
+  },
+  "toutiao": {
+    "name": "今日头条",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.toutiao.com",
+    "color": "red",
+    "interval": 600000
+  },
+  "ithome": {
+    "name": "IT之家",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://www.ithome.com",
+    "color": "red",
+    "interval": 600000
+  },
+  "thepaper": {
+    "title": "热榜",
+    "name": "澎湃新闻",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.thepaper.cn",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "thepaper-shishi": {
+    "title": "时事",
+    "name": "澎湃新闻",
+    "type": "realtime",
+    "column": "china",
+    "home": "https://m.thepaper.cn/channel/25950",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "sputniknewscn": {
+    "name": "卫星通讯社",
+    "column": "world",
+    "home": "https://sputniknews.cn",
+    "color": "orange",
+    "interval": 600000
+  },
+  "cankaoxiaoxi": {
+    "name": "参考消息",
+    "column": "world",
+    "home": "https://china.cankaoxiaoxi.com",
+    "color": "red",
+    "interval": 1800000
+  },
+  "pcbeta": {
+    "redirect": "pcbeta-windows11",
+    "name": "远景论坛",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://bbs.pcbeta.com",
+    "color": "blue",
+    "interval": 300000,
+    "title": "Win11"
+  },
+  "pcbeta-windows11": {
+    "name": "远景论坛",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://bbs.pcbeta.com",
+    "color": "blue",
+    "interval": 300000,
+    "title": "Win11"
+  },
+  "cls": {
+    "redirect": "cls-telegraph",
+    "name": "财联社",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://www.cls.cn",
+    "color": "red",
+    "interval": 300000,
+    "title": "电报"
+  },
+  "cls-telegraph": {
+    "name": "财联社",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://www.cls.cn",
+    "color": "red",
+    "interval": 300000,
+    "title": "电报"
+  },
+  "cls-depth": {
+    "name": "财联社",
+    "column": "finance",
+    "home": "https://www.cls.cn",
+    "color": "red",
+    "interval": 600000,
+    "title": "深度"
+  },
+  "cls-hot": {
+    "name": "财联社",
+    "type": "hottest",
+    "column": "finance",
+    "home": "https://www.cls.cn",
+    "color": "red",
+    "interval": 600000,
+    "title": "热门"
+  },
+  "xueqiu": {
+    "redirect": "xueqiu-hotstock",
+    "name": "雪球",
+    "type": "hottest",
+    "column": "finance",
+    "home": "https://xueqiu.com",
+    "color": "blue",
+    "interval": 120000,
+    "title": "热门股票"
+  },
+  "xueqiu-hotstock": {
+    "name": "雪球",
+    "type": "hottest",
+    "column": "finance",
+    "home": "https://xueqiu.com",
+    "color": "blue",
+    "interval": 120000,
+    "title": "热门股票"
+  },
+  "gelonghui": {
+    "title": "事件",
+    "name": "格隆汇",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://www.gelonghui.com",
+    "color": "blue",
+    "interval": 120000
+  },
+  "fastbull": {
+    "redirect": "fastbull-express",
+    "name": "法布财经",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://www.fastbull.cn",
+    "color": "emerald",
+    "interval": 120000,
+    "title": "快讯"
+  },
+  "fastbull-express": {
+    "name": "法布财经",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://www.fastbull.cn",
+    "color": "emerald",
+    "interval": 120000,
+    "title": "快讯"
+  },
+  "fastbull-news": {
+    "name": "法布财经",
+    "column": "finance",
+    "home": "https://www.fastbull.cn",
+    "color": "emerald",
+    "interval": 1800000,
+    "title": "头条"
+  },
+  "solidot": {
+    "name": "Solidot",
+    "column": "tech",
+    "home": "https://solidot.org",
+    "color": "teal",
+    "interval": 3600000
+  },
+  "hackernews": {
+    "name": "Hacker News",
+    "type": "hottest",
+    "column": "tech",
+    "home": "https://news.ycombinator.com/",
+    "color": "orange",
+    "interval": 600000
+  },
+  "producthunt": {
+    "title": "产品动态 · RSS",
+    "name": "Product Hunt",
+    "type": "realtime",
+    "column": "tech",
+    "home": "https://www.producthunt.com/",
+    "color": "red",
+    "interval": 600000
+  },
+  "github": {
+    "redirect": "github-trending-today",
+    "name": "Github",
+    "type": "hottest",
+    "column": "tech",
+    "home": "https://github.com/",
+    "color": "gray",
+    "interval": 600000,
+    "title": "Today"
+  },
+  "github-trending-today": {
+    "name": "Github",
+    "type": "hottest",
+    "column": "tech",
+    "home": "https://github.com/",
+    "color": "gray",
+    "interval": 600000,
+    "title": "Today"
+  },
+  "bilibili": {
+    "redirect": "bilibili-hot-search",
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 600000,
+    "title": "热搜"
+  },
+  "bilibili-hot-search": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 600000,
+    "title": "热搜"
+  },
+  "bilibili-hot-video": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 600000,
+    "title": "热门视频"
+  },
+  "bilibili-ranking": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "排行榜"
+  },
+  "bilibili-ranking-animation": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "动画排行"
+  },
+  "bilibili-ranking-music": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "音乐排行"
+  },
+  "bilibili-ranking-game": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "游戏排行"
+  },
+  "bilibili-ranking-entertainment": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "娱乐排行"
+  },
+  "bilibili-ranking-knowledge": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "tech",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "知识排行"
+  },
+  "bilibili-ranking-tech": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "tech",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "科技排行"
+  },
+  "bilibili-ranking-sports": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "sports",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "运动排行"
+  },
+  "bilibili-ranking-auto": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "tech",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "汽车排行"
+  },
+  "bilibili-ranking-life": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "生活排行"
+  },
+  "bilibili-ranking-food": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "美食排行"
+  },
+  "bilibili-ranking-fashion": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "时尚排行"
+  },
+  "bilibili-ranking-movie": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "电影排行"
+  },
+  "bilibili-ranking-tv": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "电视剧排行"
+  },
+  "bilibili-ranking-documentary": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "纪录片排行"
+  },
+  "bilibili-ranking-guichu": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "鬼畜"
+  },
+  "bilibili-ranking-dance": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "舞蹈"
+  },
+  "bilibili-ranking-cinema": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "影视"
+  },
+  "bilibili-ranking-guichu-theater": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "鬼畜剧场"
+  },
+  "bilibili-ranking-esports": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "sports",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "电子竞技"
+  },
+  "bilibili-ranking-science": {
+    "name": "哔哩哔哩",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "tech",
+    "home": "https://www.bilibili.com",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "科工机械"
+  },
+  "kuaishou": {
+    "name": "快手",
+    "type": "hottest",
+    "disable": "cf",
+    "column": "china",
+    "home": "https://www.kuaishou.com",
+    "color": "orange",
+    "interval": 600000
+  },
+  "kaopu": {
+    "name": "靠谱新闻",
+    "desc": "不一定靠谱，多看多思考",
+    "column": "world",
+    "home": "https://kaopu.news/",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "jin10": {
+    "name": "金十数据",
+    "type": "realtime",
+    "column": "finance",
+    "home": "https://www.jin10.com",
+    "color": "blue",
+    "interval": 600000
+  },
+  "baidu": {
+    "title": "热搜榜",
+    "name": "百度热搜",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.baidu.com",
+    "color": "blue",
+    "interval": 600000
+  },
+  "baidu-novel": {
+    "title": "小说榜",
+    "name": "百度热搜",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://top.baidu.com/board?tab=novel",
+    "color": "blue",
+    "interval": 600000
+  },
+  "baidu-movie": {
+    "title": "电影榜",
+    "name": "百度热搜",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://top.baidu.com/board?tab=movie",
+    "color": "blue",
+    "interval": 600000
+  },
+  "baidu-teleplay": {
+    "title": "电视剧榜",
+    "name": "百度热搜",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://top.baidu.com/board?tab=teleplay",
+    "color": "blue",
+    "interval": 600000
+  },
+  "baidu-car": {
+    "title": "汽车榜",
+    "name": "百度热搜",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://top.baidu.com/board?tab=car",
+    "color": "blue",
+    "interval": 600000
+  },
+  "baidu-game": {
+    "title": "游戏榜",
+    "name": "百度热搜",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://top.baidu.com/board?tab=game",
+    "color": "blue",
+    "interval": 600000
+  },
+  "nowcoder": {
+    "name": "牛客",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.nowcoder.com",
+    "color": "blue",
+    "interval": 600000
+  },
+  "sspai": {
+    "name": "少数派",
+    "type": "hottest",
+    "column": "tech",
+    "home": "https://sspai.com",
+    "color": "red",
+    "interval": 600000
+  },
+  "juejin": {
+    "name": "稀土掘金",
+    "type": "hottest",
+    "column": "tech",
+    "home": "https://juejin.cn",
+    "color": "blue",
+    "interval": 600000
+  },
+  "ifeng": {
+    "title": "热点资讯",
+    "name": "凤凰网",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.ifeng.com",
+    "color": "red",
+    "interval": 600000
+  },
+  "chongbuluo": {
+    "redirect": "chongbuluo-latest",
+    "name": "虫部落",
+    "column": "china",
+    "home": "https://www.chongbuluo.com/forum.php?mod=guide&view=newthread",
+    "color": "green",
+    "interval": 1800000,
+    "title": "最新"
+  },
+  "chongbuluo-latest": {
+    "name": "虫部落",
+    "column": "china",
+    "home": "https://www.chongbuluo.com/forum.php?mod=guide&view=newthread",
+    "color": "green",
+    "interval": 1800000,
+    "title": "最新"
+  },
+  "chongbuluo-hot": {
+    "name": "虫部落",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.chongbuluo.com/forum.php?mod=guide&view=hot",
+    "color": "green",
+    "interval": 1800000,
+    "title": "最热"
+  },
+  "douban": {
+    "title": "热门电影",
+    "name": "豆瓣",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.douban.com",
+    "color": "green",
+    "interval": 600000
+  },
+  "douban-tv": {
+    "title": "热门电视剧",
+    "name": "豆瓣",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://movie.douban.com/",
+    "color": "green",
+    "interval": 600000
+  },
+  "steam": {
+    "title": "在线人数",
+    "name": "Steam",
+    "type": "hottest",
+    "column": "world",
+    "home": "https://store.steampowered.com",
+    "color": "blue",
+    "interval": 600000
+  },
+  "steam-top-sellers": {
+    "title": "热销榜",
+    "name": "Steam",
+    "type": "hottest",
+    "column": "world",
+    "home": "https://store.steampowered.com/",
+    "color": "blue",
+    "interval": 600000
+  },
+  "steam-new-releases": {
+    "title": "新品榜",
+    "name": "Steam",
+    "type": "hottest",
+    "column": "world",
+    "home": "https://store.steampowered.com/",
+    "color": "blue",
+    "interval": 600000
+  },
+  "tencent": {
+    "redirect": "tencent-hot",
+    "name": "腾讯新闻",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://news.qq.com/tag/aEWqxLtdgmQ=",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "综合早报"
+  },
+  "tencent-hot": {
+    "name": "腾讯新闻",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://news.qq.com/tag/aEWqxLtdgmQ=",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "综合早报"
+  },
+  "freebuf": {
+    "title": "网络安全",
+    "name": "Freebuf",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.freebuf.com/",
+    "color": "green",
+    "interval": 600000
+  },
+  "qqvideo": {
+    "redirect": "qqvideo-tv-hotsearch",
+    "name": "腾讯视频",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://v.qq.com/channel/tv",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "热搜榜"
+  },
+  "qqvideo-tv-hotsearch": {
+    "name": "腾讯视频",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://v.qq.com/channel/tv",
+    "color": "blue",
+    "interval": 1800000,
+    "title": "热搜榜"
+  },
+  "iqiyi": {
+    "redirect": "iqiyi-hot-ranklist",
+    "name": "爱奇艺",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.iqiyi.com",
+    "color": "green",
+    "interval": 1800000,
+    "title": "热播榜"
+  },
+  "iqiyi-hot-ranklist": {
+    "name": "爱奇艺",
+    "type": "hottest",
+    "column": "china",
+    "home": "https://www.iqiyi.com",
+    "color": "green",
+    "interval": 1800000,
+    "title": "热播榜"
+  },
+  "aljazeera": {
+    "title": "Latest · RSS",
+    "name": "Al Jazeera",
+    "column": "world",
+    "home": "https://www.aljazeera.com/",
+    "color": "orange",
+    "interval": 1800000
+  },
+  "dw": {
+    "title": "Top stories · RSS",
+    "name": "DW",
+    "column": "world",
+    "home": "https://www.dw.com/en/top-stories/s-9097",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "france24": {
+    "title": "Latest · RSS",
+    "name": "France 24",
+    "column": "world",
+    "home": "https://www.france24.com/en/",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "politico": {
+    "title": "Politics · RSS",
+    "name": "Politico",
+    "column": "world",
+    "home": "https://www.politico.com/politics",
+    "color": "red",
+    "interval": 1800000
+  },
+  "thehill": {
+    "title": "Latest · RSS",
+    "name": "The Hill",
+    "column": "world",
+    "home": "https://thehill.com/",
+    "color": "green",
+    "interval": 1800000
+  },
+  "nature": {
+    "title": "Current issue · RSS",
+    "name": "Nature",
+    "column": "world",
+    "home": "https://www.nature.com/nature/",
+    "color": "green",
+    "interval": 1800000
+  },
+  "sciencedaily": {
+    "title": "Top science · RSS",
+    "name": "ScienceDaily",
+    "column": "world",
+    "home": "https://www.sciencedaily.com/news/top/science/",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "who": {
+    "title": "News · RSS",
+    "name": "WHO",
+    "column": "world",
+    "home": "https://www.who.int/news-room",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "edsurge": {
+    "title": "Articles · RSS",
+    "name": "EdSurge",
+    "column": "world",
+    "home": "https://www.edsurge.com/",
+    "color": "purple",
+    "interval": 1800000
+  },
+  "insidehighered": {
+    "title": "Latest · RSS",
+    "name": "Inside Higher Ed",
+    "column": "world",
+    "home": "https://www.insidehighered.com/",
+    "color": "green",
+    "interval": 1800000
+  },
+  "motor1": {
+    "title": "News · RSS",
+    "name": "Motor1",
+    "column": "world",
+    "home": "https://www.motor1.com/news/",
+    "color": "red",
+    "interval": 1800000
+  },
+  "electrek": {
+    "title": "Latest · RSS",
+    "name": "Electrek",
+    "column": "world",
+    "home": "https://electrek.co/",
+    "color": "green",
+    "interval": 1800000
+  },
+  "polygon": {
+    "title": "Latest · RSS",
+    "name": "Polygon",
+    "column": "world",
+    "home": "https://www.polygon.com/",
+    "color": "orange",
+    "interval": 1800000
+  },
+  "pcgamer": {
+    "title": "Latest · RSS",
+    "name": "PC Gamer",
+    "column": "world",
+    "home": "https://www.pcgamer.com/",
+    "color": "red",
+    "interval": 1800000
+  },
+  "variety": {
+    "title": "Latest · RSS",
+    "name": "Variety",
+    "column": "world",
+    "home": "https://variety.com/",
+    "color": "purple",
+    "interval": 1800000
+  },
+  "billboard": {
+    "title": "Music news · RSS",
+    "name": "Billboard",
+    "column": "world",
+    "home": "https://www.billboard.com/",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "lithub": {
+    "title": "Latest · RSS",
+    "name": "Literary Hub",
+    "column": "world",
+    "home": "https://lithub.com/",
+    "color": "orange",
+    "interval": 1800000
+  },
+  "googletrends-us": {
+    "title": "United States · RSS",
+    "name": "Google Trends",
+    "type": "hottest",
+    "column": "world",
+    "home": "https://trends.google.com/trending?geo=US",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "googletrends-tw": {
+    "title": "Taiwan · RSS",
+    "name": "Google Trends",
+    "type": "hottest",
+    "column": "world",
+    "home": "https://trends.google.com/trending?geo=TW",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "huggingface": {
+    "title": "Blog · RSS",
+    "name": "Hugging Face",
+    "column": "tech",
+    "home": "https://huggingface.co/blog",
+    "color": "yellow",
+    "interval": 1800000
+  },
+  "arxiv-ai": {
+    "title": "cs.AI · RSS",
+    "name": "arXiv",
+    "column": "tech",
+    "home": "https://arxiv.org/list/cs.AI/recent",
+    "color": "red",
+    "interval": 1800000
+  },
+  "appstore-us": {
+    "title": "US Top Free · API",
+    "name": "App Store",
+    "type": "hottest",
+    "column": "tech",
+    "home": "https://apps.apple.com/us/charts/iphone",
+    "color": "blue",
+    "interval": 1800000
+  },
+  "npm": {
+    "title": "Trending keyword · API",
+    "name": "npm",
+    "type": "hottest",
+    "column": "tech",
+    "home": "https://www.npmjs.com/",
+    "color": "red",
+    "interval": 1800000
+  },
+  "crates": {
+    "title": "Most downloaded · API",
+    "name": "crates.io",
+    "type": "hottest",
+    "column": "tech",
+    "home": "https://crates.io/",
+    "color": "orange",
+    "interval": 1800000
+  },
+  "wikipedia": {
+    "title": "Featured & most read · API",
+    "name": "Wikipedia",
+    "type": "hottest",
+    "column": "world",
+    "home": "https://en.wikipedia.org/wiki/Main_Page",
+    "color": "gray",
+    "interval": 1800000
+  },
+  "youtube": {
+    "redirect": "youtube-us",
+    "name": "YouTube",
+    "type": "hottest",
+    "column": "world",
+    "home": "https://www.youtube.com/feed/trending?gl=US",
+    "color": "red",
+    "interval": 1800000,
+    "title": "Most Popular · US"
+  },
+  "youtube-us": {
+    "name": "YouTube",
+    "type": "hottest",
+    "column": "world",
+    "home": "https://www.youtube.com/feed/trending?gl=US",
+    "color": "red",
+    "interval": 1800000,
+    "title": "Most Popular · US"
+  },
+  "youtube-gb": {
+    "name": "YouTube",
+    "type": "hottest",
+    "column": "world",
+    "home": "https://www.youtube.com/feed/trending?gl=GB",
+    "color": "red",
+    "interval": 1800000,
+    "title": "Most Popular · GB"
+  },
+  "youtube-tw": {
+    "name": "YouTube",
+    "type": "hottest",
+    "column": "world",
+    "home": "https://www.youtube.com/feed/trending?gl=TW",
+    "color": "red",
+    "interval": 1800000,
+    "title": "Most Popular · TW"
+  }
+}
